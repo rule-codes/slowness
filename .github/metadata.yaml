@@ -1,0 +1,9 @@
+description: "Slowness for Swift: time per length, the reciprocal of a speed, as a kind of quantity."
+topics:
+  - primitives
+  - quantity
+  - physics
+homepage: "https://rule.codes"
+readme:
+  family: E
+layer: atoms
