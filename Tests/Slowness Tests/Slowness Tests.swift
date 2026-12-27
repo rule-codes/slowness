@@ -15,8 +15,8 @@ extension `Slowness Tests` {
     }
 
     @Suite struct `A slowness is the reciprocal of a velocity` {
-        @Test func `Its dimension balances`() {
-            #expect(Slowness.dimension == Quantity.Dimension.one / Velocity.dimension)
+        @Test func `Its dimension balances`() throws {
+            #expect(try Slowness.dimension == Quantity.Dimension.one / Velocity.dimension)
         }
 
         @Test func `A velocity's slowness, and back`() {
